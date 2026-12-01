@@ -85,7 +85,7 @@ This function displays the five games that have the highest percentage of positi
 | Assetto Corsa | $19.99 | 92% |
 | Golf It! | $8.99 | 90% |
 
-**I found that out of the five sport games displayed, CarX Drift Racing Online received teh highest percentage of positive reviews. **
+**I found that out of the five sport games displayed, CarX Drift Racing Online received teh highest percentage of positive reviews.**
 
 🛒 **CheapShark API: Game Deals**
 
