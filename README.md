@@ -107,7 +107,7 @@ I used the CheapShark API to find Batman games that were on sale for $20 or less
 
 *Note: The historical prices for my Steam dataset are from March 2025. Prices offered through CheapShark sales fluctuate through time.*
 
-🏅**GameFinder's Final Picks**
+### 🏅 GameFinder's Final Picks
 Below are my top 3 Sports game recommendations for a $20 budget, displaying games with at least 80% positive reviews.
 
 | Game | Price | Hours per Dollar |
