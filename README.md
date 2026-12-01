@@ -10,9 +10,25 @@ With so many choices at so many price points, it can be hard for budget gamers t
 ## 🕹️ What it does
 My app answers three questions: 
 1. **Genre and budget:** Which highly rated games fit the genre and budget the gamer types in?
+
    GameFinder sorts games by their genre and price and then ranks them based on positive reviews.
-3. **Playtime value:** Which games offer the most hours of play for their price?
-4. **Positive reviews:** Which games have the highest percentage of positive reviews within the gamer's budget?
+   
+2. **Playtime value:** Which games offer the most hours of play for their price?
+
+GameFinder divides the average playtime by price to find games that give you more playtime for your money.
+   
+3. **Positive reviews:** Which games have the highest percentage of positive reviews within the gamer's budget?
+
+GameFinder finds affordable games and sorts them from the highest percentage of positive reviews to the lowest percentage of positive reviews.
+
+### ⭐️ GameFinder at a Glance
+| Feature | What it helps you find |
+|---|---|
+| 💰 Budget Filter | Games that fit your budget |
+| ⭐️ Positive Reviews | Games with high ratings from players |
+| ⏱️ Playtime Value | Additional gameplay for your money |
+| 🎮 Genre Search | Games that match your preference |
+| 🛒 CheapShark Deals | Recent sales and discount prices |
 
 ## 📊 Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
