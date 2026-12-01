@@ -67,6 +67,16 @@ This function displays the five games that have the highest percentage of positi
 
 **This shows some of the highest-rated games are affordable or even free!**
 
+⏱️ Best Playtime For Your Money 
+
+| Game | Price | Hours per Dollar |
+|---|---|---|
+| Killing Floor 2 | $2.99 | 182.68 |
+| Age of History II | $4.99 | 70.12 |
+| Cookie Clicker | $4.99 | 61.86 |
+
+**This shows that a cheaper game can give a lot of gameplay for tiem the money spent**
+
 ## AI Use Disclosure 
 Coming soon
 
