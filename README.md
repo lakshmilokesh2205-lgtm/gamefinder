@@ -99,6 +99,7 @@ I used the CheapShark API to find Batman games that were on sale for $20 or less
 | LEGO Batman 2: DC Super Heroes | $3.29 |
 
 **I discovered that I can find more recent game deals that meet my budget thanks to the API**
+
 *Note: The historical prices for my Steam dataset are from March 2025. Prices offered through CheapShark sales fluctuate through time.*
 
 ## 🤖 AI Use Disclosure 
