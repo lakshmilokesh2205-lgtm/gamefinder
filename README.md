@@ -105,6 +105,8 @@ I used ChatGPT to help with parts of my code such as troubleshooting errors and 
 
 ## Author
 Lakshmi Lokesh
+
 University of Georgia - Terry College of Business
+
 MIST 4600 | Fall 2026
 
