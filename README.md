@@ -98,10 +98,13 @@ I used the CheapShark API to find Batman games that were on sale for $20 or less
 | LEGO Batman 2: DC Super Heroes | $3.29 |
 
 **I discovered that I can find more recent game deals that meet my budget thanks to the API**
-_Note:_Prices_from_March____
+*Note: The historical prices for my Steam dataset are from March 2025. Prices offered through CheapShark sales fluctuate through time.*
 
 ## AI Use Disclosure 
-Coming soon
+I used ChatGPT to help with parts of my code such as troubleshooting errors and when asking how I should make the tables for README. I reviewed and tested my code in Google Colab to make sure all my code was executed correctly.
 
 ## Author
 Lakshmi Lokesh
+University of Georgia - Terry College of Business
+MIST 4600 | Fall 2026
+
