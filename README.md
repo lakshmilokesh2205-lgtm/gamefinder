@@ -45,7 +45,7 @@ The dataset contains details about game titles, costs, genres, favorable reviews
 ## 🚀 How to run it
 1. Go to Google Colab and open GameFinder.ipynb
 2. Confirm that steam_games.csv is uploaded to your Google Drive.
-3. Click **Runtime** -> **Run all**
+3. Click **Runtime** → **Run all**
 4. When requested, grant access to Google Drive.
 5. Check the results for recommendations for genres, playtime, and good reviews.
 
