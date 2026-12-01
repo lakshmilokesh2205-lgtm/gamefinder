@@ -15,11 +15,11 @@ My app answers three questions:
    
 2. **Playtime value:** Which games offer the most hours of play for their price?
 
-GameFinder divides the average playtime by price to find games that give you more playtime for your money.
+   GameFinder divides the average playtime by price to find games that give you more playtime for your money.
    
 3. **Positive reviews:** Which games have the highest percentage of positive reviews within the gamer's budget?
 
-GameFinder finds affordable games and sorts them from the highest percentage of positive reviews to the lowest percentage of positive reviews.
+   GameFinder finds affordable games and sorts them from the highest percentage of positive reviews to the lowest percentage of positive reviews.
 
 ### ⭐️ GameFinder at a Glance
 | Feature | What it helps you find |
