@@ -82,6 +82,7 @@ This function displays the five games that have the highest percentage of positi
 |---|---|---|
 | CarX Drift Racing Online | $14.99 | 95% |
 | SpeedRunners | $14.99 | 94% |
+| Football Manager 2021 | Free | 93% |
 | Assetto Corsa | $19.99 | 92% |
 | Golf It! | $8.99 | 90% |
 
