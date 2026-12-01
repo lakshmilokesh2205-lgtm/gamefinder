@@ -91,7 +91,7 @@ This function displays the five games that have the highest percentage of positi
 | Assetto Corsa | $19.99 | 92% |
 | Golf It! | $8.99 | 90% |
 
-**I found that out of the five sport games displayed, CarX Drift Racing Online received teh highest percentage of positive reviews.**
+**I found that out of the five sport games displayed, CarX Drift Racing Online received the highest percentage of positive reviews.**
 
 🛒 **CheapShark API: Game Deals**
 
@@ -106,6 +106,16 @@ I used the CheapShark API to find Batman games that were on sale for $20 or less
 **I discovered that I can find more recent game deals that meet my budget thanks to the API**
 
 *Note: The historical prices for my Steam dataset are from March 2025. Prices offered through CheapShark sales fluctuate through time.*
+
+🏅**GameFinder's Final Picks**
+Below are my top 3 Sports game recommendations for a $20 budget, displaying games with at least 80% positive reviews.
+
+| Game | Price | Hours per Dollar |
+|---|---|---|
+| CarX Drift Racing Online | $14.99 | 1.92 |
+| DiRT Rally 2.0 | $19.99 | 1.01 |
+| Riders Republic | $7.99 | 0.93 |
+
 
 ## 🤖 AI Use Disclosure 
 I used ChatGPT to help with parts of my code such as troubleshooting errors and when asking how I should make the tables for README. I reviewed and tested my code in Google Colab to make sure all my code was executed correctly.
