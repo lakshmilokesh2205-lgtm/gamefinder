@@ -53,7 +53,7 @@ The dataset contains details about game titles, costs, genres, favorable reviews
 ## 🏆 Example output
 Here are a few of the actual results from my GameFinder notebook using a **$20 budget**
 
-⭐️ Highest Positive Reviews
+⭐️ **Highest Positive Reviews**
 
 This function displays the five games that have the highest percentage of positive reviews that are in my budget.
 
@@ -67,7 +67,7 @@ This function displays the five games that have the highest percentage of positi
 
 **This shows some of the highest-rated games are affordable or even free!**
 
-⏱️ Best Playtime For Your Money 
+⏱️ **Best Playtime For Your Money** 
 
 | Game | Price | Hours per Dollar |
 |---|---|---|
@@ -77,7 +77,7 @@ This function displays the five games that have the highest percentage of positi
 
 **This shows that a cheaper game can give a lot of gameplay for tiem the money spent**
 
-🏎️ Highest-Rated Sports Games Under $20
+🏎️ **Highest-Rated Sports Games Under $20**
 | Game | Price | Positive Review |
 |---|---|---|
 | CarX Drift Racing Online | $14.99 | 95% |
@@ -87,7 +87,7 @@ This function displays the five games that have the highest percentage of positi
 
 **I found that out of the five sport games displayed, CarX Drift Racing Online received teh highest percentage of positive reviews. **
 
-🛒 CheapShark API: Game Deals
+🛒 **CheapShark API: Game Deals**
 
 I used the CheapShark API to find Batman games that were on sale for $20 or less.
 
