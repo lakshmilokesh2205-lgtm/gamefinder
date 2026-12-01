@@ -33,6 +33,8 @@ GameFinder finds affordable games and sorts them from the highest percentage of 
 ## 📊 Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
 
+The dataset contains details about game titles, costs, genres, favorable reviews, and average playtime. Using this data, I was able to compare games and assist people in locating reasonably priced choices with high ratings and worthwhile playtime.
+
 ## 🛠️ Built with
 - Python and pandas, in Google Colab
 - Coming soon: my outside tool
