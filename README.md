@@ -89,6 +89,16 @@ This function displays the five games that have the highest percentage of positi
 
 🛒 CheapShark API: Game Deals
 
+I used the CheapShark API to find Batman games that were on sale for $20 or less.
+
+| Game | Sale Price |
+|---|---|
+| Batman: Arkham Bundle | $16.45 |
+| LEGO Batman: The Videogame | $3.00 |
+| LEGO Batman 2: DC Super Heroes | $3.29 |
+
+**I discovered that I can find more recent game deals that meet my budget thanks to the API**
+_Note:_Prices_from_March____
 
 ## AI Use Disclosure 
 Coming soon
