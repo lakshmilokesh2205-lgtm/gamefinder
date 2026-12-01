@@ -48,9 +48,24 @@ The dataset contains details about game titles, costs, genres, favorable reviews
 3. Click **Runtime** → **Run all**
 4. When requested, grant access to Google Drive.
 5. Check the results for recommendations for genres, playtime, and good reviews.
+6. The CheapShark API will show Batman game discounts of $20 or less.
 
-## Example output
-Coming soon
+## 🏆 Example output
+Here are a few of the actual results from my GameFinder notebook using a **$20 budget**
+
+⭐️ Highest Positive Reviews
+
+This function displays the five games that have the highest percentage of positive reviews that are in my budget.
+
+| Game | Price | Positive Reviews |
+|---|---|---|
+| HoloCure – Save the Fans! | Free | 99% |
+| People Playground | $9.99 | 98% |
+| Vampire Survivors | $4.99 | 98% |
+| OneShot | $9.99 | 98% |
+| VPet-Simulator | Free | 98% |
+
+**This shows some of the highest-rated games are affordable or even free!**
 
 ## AI Use Disclosure 
 Coming soon
