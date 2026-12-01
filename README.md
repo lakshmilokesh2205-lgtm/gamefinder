@@ -36,8 +36,11 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 The dataset contains details about game titles, costs, genres, favorable reviews, and average playtime. Using this data, I was able to compare games and assist people in locating reasonably priced choices with high ratings and worthwhile playtime.
 
 ## 🛠️ Built with
-- Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- Python: To set up the class and functions.
+- Pandas: For sorting, filtering, and comparing game data
+- Google Colab: To develop and execute my code
+- GitHub: To save and share my work
+- CheapShark API: To compare sale prices and find more recent game discounts.
 
 ## How to run it
 
