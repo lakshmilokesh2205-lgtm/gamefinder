@@ -21,6 +21,11 @@ My app answers three questions:
 
    GameFinder finds affordable games and sorts them from the highest percentage of positive reviews to the lowest percentage of positive reviews.
 
+### 🏅GameFinder's Final Picks
+
+This feature takes into account the genre, budget, good reviews, and value for time played, thereby suggesting three games to the gamer. In this way, there is no need to consider all the factors individually, but one can easily make the right choice using this feature.
+
+
 ### ⭐️ GameFinder at a Glance
 | Feature | What it helps you find |
 |---|---|
