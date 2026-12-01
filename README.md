@@ -77,6 +77,19 @@ This function displays the five games that have the highest percentage of positi
 
 **This shows that a cheaper game can give a lot of gameplay for tiem the money spent**
 
+🏎️ Highest-Rated Sports Games Under $20
+| Game | Price | Positive Review |
+|---|---|---|
+| CarX Drift Racing Online | $14.99 | 95% |
+| SpeedRunners | $14.99 | 94% |
+| Assetto Corsa | $19.99 | 92% |
+| Golf It! | $8.99 | 90% |
+
+**I found that out of the five sport games displayed, CarX Drift Racing Online received teh highest percentage of positive reviews. **
+
+🛒 CheapShark API: Game Deals
+
+
 ## AI Use Disclosure 
 Coming soon
 
