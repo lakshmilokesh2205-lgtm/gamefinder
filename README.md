@@ -10,7 +10,6 @@ With so many choices at so many price points, it can be hard for budget gamers t
 ## 🕹️ What it does
 My app answers three questions: 
 1. **Genre and budget:** Which highly rated games fit the genre and budget the gamer types in?
-
    GameFinder sorts games by their genre and price and then ranks them based on positive reviews.
 3. **Playtime value:** Which games offer the most hours of play for their price?
 4. **Positive reviews:** Which games have the highest percentage of positive reviews within the gamer's budget?
